@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="240" viewBox="0 0 720 240" role="img" aria-labelledby="title desc">
+  <title id="title">Webcam Gesture Mouse</title>
+  <desc id="desc">A hand gesture inside a webcam lens with cursor motion marks, beside the project name.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111c3b"/><stop offset="1" stop-color="#202b57"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#76f4ed"/><stop offset="1" stop-color="#32baf4"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="208" height="208" rx="54" fill="url(#bg)"/>
+  <circle cx="120" cy="120" r="68" fill="none" stroke="url(#cyan)" stroke-width="8"/>
+  <circle cx="120" cy="120" r="55" fill="#172447" stroke="#36476f" stroke-width="2"/>
+  <!-- Gesture hand: index finger raised, thumb extended, remaining fingers folded -->
+  <path d="M104 151v-39c0-7 11-7 11 0V91c0-8 12-8 12 0v21-14c0-8 12-8 12 0v16-9c0-7 11-7 11 0v20c0 19-12 32-30 32h-3c-9 0-17-2-23-9l-13-16c-5-7 4-15 10-9l13 12Z" fill="url(#cyan)" stroke="#d7fffd" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M165 75l13-10M172 91l17-2M67 76 56 67" fill="none" stroke="#ff6e9b" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="178" cy="65" r="4" fill="#ff6e9b"/><circle cx="190" cy="89" r="4" fill="#ff6e9b"/>
+  <text x="260" y="111" fill="#f4f7ff" font-family="Segoe UI, Arial, sans-serif" font-size="43" font-weight="700" letter-spacing="-1.2">Webcam Gesture</text>
+  <text x="262" y="164" fill="#76f4ed" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="600" letter-spacing="1">MOUSE</text>
+  <path d="M262 185h76" stroke="#ff6e9b" stroke-width="4" stroke-linecap="round"/>
+</svg>
